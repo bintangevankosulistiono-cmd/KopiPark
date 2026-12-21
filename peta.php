@@ -30,8 +30,9 @@
   </div>
 
   <div class="map-legend panel-control">
-    <span><img class="legend-marker" src="assets/images/marker-parking-red.png?v=3" alt="">Ada Juru Parkir</span>
-    <span><img class="legend-marker" src="assets/images/marker-no-parking-green.png?v=3" alt="">Tidak Ada Juru Parkir</span>
+    <span><img class="legend-marker" src="assets/images/marker-parking-red.png?v=3" alt="">Ada Juru Parkir <strong id="legendAda">0</strong></span>
+    <span><img class="legend-marker" src="assets/images/marker-no-parking-green.png?v=3" alt="">Tidak Ada Juru Parkir <strong id="legendTidakAda">0</strong></span>
+    <span><i class="legend-wms" aria-hidden="true"></i>Batas Administrasi DIY</span>
   </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>

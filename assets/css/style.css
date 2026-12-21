@@ -147,7 +147,9 @@ body { margin: 0; color: var(--kopi-tua); }
 .filter-button.active span { background: #fff; color: var(--kopi-coklat); }
 .map-legend { right: .75rem; bottom: 1.75rem; display: grid; gap: .35rem; padding: .55rem .65rem; font-size: .78rem; }
 .map-legend span { display: flex; align-items: center; gap: .35rem; }
+.map-legend strong { margin-left: auto; }
 .legend-marker { width: 1.5rem; height: 1.5rem; object-fit: contain; }
+.legend-wms { width: 1.5rem; height: .65rem; border: 2px solid #c0392b; background: rgba(127, 179, 213, .18); }
 .kopipark-symbol { object-fit: contain; }
 
 .report-page { background: #f8f4ec; min-height: 100%; }

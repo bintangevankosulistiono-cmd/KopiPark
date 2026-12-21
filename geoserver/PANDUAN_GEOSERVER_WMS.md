@@ -33,3 +33,13 @@ Pastikan `batas_administrasi_diy` atau nama layer yang dipilih benar-benar terca
 
 ## Integrasi Leaflet
 `peta.js` memanggil `L.tileLayer.wms(...)` sebagai layer aktif. Gunakan Network tab browser untuk memastikan request tile WMS ke URL GeoServer benar-benar terjadi. Aplikasi tetap dapat membuka basemap OSM tanpa GeoServer, tetapi lapisan GeoServer hanya dapat dinyatakan berhasil setelah WMS diterbitkan dan diuji.
+
+## Status implementasi saat ini
+
+Workspace `kopipark` dan layer `kopipark:batas_administrasi_diy` telah dibuat dan dipublikasikan. Sumber contoh adalah `batas_administrasi_diy.shp`, dikonversi dari GeoJSON geoBoundaries untuk provinsi Special Region of Yogyakarta.
+
+Verifikasi berhasil:
+
+- `GetCapabilities`: HTTP 200
+- `GetMap`: HTTP 200, format `image/png`
+- Leaflet memuat layer `kopipark:batas_administrasi_diy`

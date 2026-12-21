@@ -8,7 +8,6 @@ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
   attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
 }).addTo(map);
 
-// Ubahlah nilai ini setelah GeoServer/layer batas administrasi DIPUBLISH dan diuji.
 const geoServerConfig = {
   enabled: true,
   url: 'http://localhost:8080/geoserver/kopipark/wms',
@@ -24,7 +23,8 @@ if (geoServerConfig.enabled) {
     format: geoServerConfig.format,
     transparent: geoServerConfig.transparent,
     version: geoServerConfig.version,
-    attribution: 'Batas administrasi DIY: Geoportal/instansi pemerintah yang relevan'
+    attribution: 'Batas administrasi DIY: geoBoundaries/OpenStreetMap',
+    styles: 'kopipark_boundary'
   });
   wmsLayer.addTo(map);
 }
@@ -81,6 +81,8 @@ function updateMarkers() {
   document.getElementById('countSemua').textContent = counts.semua;
   document.getElementById('countAda').textContent = counts.ada;
   document.getElementById('countTidakAda').textContent = counts.tidak_ada;
+  document.getElementById('legendAda').textContent = counts.ada;
+  document.getElementById('legendTidakAda').textContent = counts.tidak_ada;
 }
 
 async function loadReports() {
