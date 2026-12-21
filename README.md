@@ -59,28 +59,6 @@ Komponen berikut disertakan sebagai bukti implementasi, pengujian, dan penyajian
 - `database/kopipark.sql`: impor database
 - `geoserver/PANDUAN_GEOSERVER_WMS.md`: publikasi WMS
 
-## Poster A3
-
-Buat poster A3 dengan ukuran **297 x 420 mm**, berorientasi portrait, dengan memuat komponen berikut:
-
-1. Nama dan logo produk.
-2. Gambaran singkat/deskripsi produk.
-3. Masalah yang diselesaikan dan tujuan WebGIS.
-4. Teknologi pembangun produk.
-5. Sumber data dan metode pengumpulan data.
-6. Screenshot antarmuka utama:
-   - halaman landing;
-   - peta dengan marker dan legenda;
-   - filter status;
-   - tabel laporan;
-   - modal tambah/edit laporan.
-7. Alur penggunaan singkat dari penambahan laporan hingga tampil di peta.
-8. Informasi lapisan peta, basemap, marker, dan WMS.
-9. Status implementasi proyek dan pengembangan lanjutan.
-10. Nama anggota kelompok dan sumber data terverifikasi.
-
-Poster wajib disusun secara digital dan dikumpulkan dengan format PDF, bila dosen juga meminta format lain maka sertakan format sesuai arahan dosen.
-
 ## Tangkapan Layar
 
 ### Halaman Landing
@@ -169,12 +147,3 @@ Pada halaman Laporan, tombol Edit membuka modal untuk mengubah nama, status juru
 - phpMyAdmin tabel dan satu data uji nyata
 - GeoServer workspace/store/layer/WMS preview
 - DevTools request WMS dan `ambil_laporan.php`
-
-## Hapus data uji
-Tidak ada data uji bawaan. Jika data uji sementara pernah dimasukkan, hapus secara eksplisit:
-
-```sql
-USE kopipark;
-DELETE FROM laporan_coffeeshop WHERE nama_coffeeshop LIKE '%TEST%';
-```
-
